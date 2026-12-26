@@ -111,6 +111,9 @@ box-shadow:
 
 ## 参考資料
 
+> **参考資料の参照方針（AI向け）**
+> 本ファイルの内容を基本の設計指針として使用する。原則として、以下のリンク先を読み込む必要はない。実装に必要な情報が本ファイルだけでは不足する場合や、最新の公式仕様を確認する必要がある場合に限り、該当する資料・箇所だけを参照すること。すべてのリンク先を一括取得したり、関連ページを網羅的に読み込んだりしない。
+
 - [Apple HIG — Design principles](https://developer.apple.com/design/human-interface-guidelines/design-principles)
 - [Apple HIG — Layout](https://developer.apple.com/design/human-interface-guidelines/layout)
 - [Apple HIG — Typography](https://developer.apple.com/design/human-interface-guidelines/typography)
