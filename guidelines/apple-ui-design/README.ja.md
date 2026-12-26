@@ -1,5 +1,7 @@
 # Apple UIデザインガイドライン
 
+[English](README.md) | [日本語](README.ja.md) | [한국어](README.ko.md) · [Repository](../../README.md)
+
 ## デザインディレクション
 
 UI実装時は、Appleの最新のHuman Interface Guidelines（HIG）とLiquid Glassのデザイン言語を基本方針とする。

@@ -1,5 +1,7 @@
 # アンチAI風UIデザインガイドライン
 
+[English](README.md) | [日本語](README.ja.md) | [한국어](README.ko.md) · [Repository](../../README.md)
+
 ## 基本方針
 
 UIは装飾の多さで完成度を演出するのではなく、ユーザーが目的を達成しやすい構造にする。

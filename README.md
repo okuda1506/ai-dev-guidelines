@@ -1,44 +1,46 @@
 # ai-dev-guidelines
 
-AIを活用したソフトウェア開発で繰り返し使用する設計思想や実装方針をまとめたガイドライン集です。
+[English](README.md) | [日本語](README.ja.md) | [한국어](README.ko.md)
 
-プロジェクトやAIツールが変わっても、同じ設計方針を適用できるようにMarkdownで管理しています。毎回同じ指示を入力する手間を減らし、実装の品質と一貫性を保つことを目的としています。
+A collection of reusable design principles and implementation guidelines for AI-assisted software development.
 
-本リポジトリは、まず自分の開発で使うことを目的に作成しています。現在はCodexを使用しているため、記述や使用例にCodexが登場することがあります。Claude Codeなど、ほかのAIエージェントを使用する場合は、お使いのエージェント名や仕様に合わせて適宜読み替えてください。
+The guidelines are maintained in Markdown so that the same design approach can be applied across different projects and AI tools. The goal is to reduce repetitive prompting and maintain consistent implementation quality.
 
-## ガイドライン
+I created this repository primarily for my own development workflow. I currently use Codex, so references and examples may mention it. If you use Claude Code or another AI agent, adapt the agent names and instructions to your own tool as appropriate.
 
-| ファイル | 内容 |
+## Guidelines
+
+| File | Description |
 | --- | --- |
-| [Apple UIデザインガイドライン](apple-ui-design.md) | AppleのHuman Interface Guidelinesを参考にした独自のUI設計指針。Liquid Glass風の質感、タイポグラフィ、レイアウト、モーションなど。 |
-| [アンチAI風UIデザインガイドライン](anti-ai-ui-design.md) | AI生成UIにありがちな過剰な装飾や冗長な文言、操作性の問題を避けるための10項目。 |
+| [Apple UI Design Guidelines](guidelines/apple-ui-design/README.md) | Independent UI design guidance inspired by Apple's Human Interface Guidelines, including Liquid Glass-inspired materials, typography, layout, and motion. |
+| [Anti-AI-Looking UI Design Guidelines](guidelines/anti-ai-ui-design/README.md) | Ten principles for avoiding needless decoration, redundant wording, and usability problems commonly found in AI-generated UIs. |
 
-## 使い方
+## Usage
 
-実装する内容に応じて必要なガイドラインを選び、AIに読み込ませた上で作業を依頼します。リポジトリをクローンしてローカルのファイルを指定するか、AIがアクセスできる場合はGitHub上のファイルを指定してください。
+Select the guidelines relevant to your implementation and ask your AI agent to read them before starting work. Clone this repository and specify the local file paths, or provide the GitHub file links if your agent can access them.
 
-### プロンプト例
+### Example prompt
 
 ```text
-以下のガイドラインを読み込み、内容に従ってUIを実装してください。
+Read the following guidelines and implement the UI accordingly.
 
-- apple-ui-design.md
-- anti-ai-ui-design.md
+- guidelines/apple-ui-design/README.md
+- guidelines/anti-ai-ui-design/README.md
 
-既存の業務仕様やプロジェクト固有の設計方針は維持してください。
-参考資料は必要な場合のみ、該当する箇所を参照してください。
+Preserve existing business requirements and project-specific design conventions.
+Consult linked reference materials only when needed and only for the relevant sections.
 ```
 
-繰り返し利用する場合は、プロジェクトの `AGENTS.md` などに参照先と適用条件を記載する方法もあります。AIが対象ファイルを参照できるようにしてください。
+For repeated use, you can also specify the document paths and conditions for using them in your project's `AGENTS.md` or equivalent file. Make sure your agent can access the referenced files.
 
-### Skillsとして利用する
+### Using guidelines as Skills
 
-CodexやClaude Codeなど、Skillsに対応したAIツールで繰り返し利用する場合は、ガイドラインをSkill化する方法もあります。
+If you repeatedly use these guidelines with a tool that supports Skills, such as Codex or Claude Code, you can turn them into a Skill.
 
-`SKILL.md` に目的、適用条件、実行手順を記載し、必要なガイドラインを参照資料として関連付けます。UI実装やデザインレビューなど、対象の作業に応じてSkillを呼び出すことで、毎回同じ指示を入力する手間を減らせます。詳細な資料は必要な場合に読み込む構成にすると、コンテキストの消費も抑えやすくなります。
+Define the purpose, activation conditions, and workflow in a `SKILL.md` file, and associate the necessary guidelines as reference materials. Invoking the Skill for relevant work, such as UI implementation or design reviews, reduces repetitive instructions. Structuring the Skill so that detailed reference material is loaded only when needed can also reduce context consumption.
 
-## ライセンス
+## License
 
-本リポジトリの独自のドキュメントは [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) で提供します。出典を明記し、ライセンスの条件に従って利用・改変できます。詳しくは [LICENSE](LICENSE) を参照してください。
+Original documentation in this repository is made available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may use and adapt it with attribution and in accordance with the license terms. See [LICENSE](LICENSE) for details.
 
-外部の参考資料、商標、第三者の素材には、それぞれの権利と利用条件が適用されます。本リポジトリはAppleの公式ガイドラインではなく、Appleとの提携・公認を示すものではありません。
+External references, trademarks, and third-party materials are subject to their respective rights and terms. This repository is not an official Apple guideline and does not imply affiliation with or endorsement by Apple.
