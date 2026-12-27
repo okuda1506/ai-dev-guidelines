@@ -18,7 +18,11 @@ I created this repository primarily for my own development workflow. I currently
 
 ## Usage
 
-Select the guidelines relevant to your implementation and ask your AI agent to read them before starting work. Clone this repository and specify the local file paths, or provide the GitHub file links if your agent can access them.
+Select the guidelines relevant to your implementation and ask your AI agent to read them before starting work.
+
+If you plan to customize the guidelines for your own projects and maintain them over time, fork this repository on GitHub first, then clone your fork to your local environment. Modify the guidelines as needed and specify the local file paths in your prompts. You can also sync your fork with this repository to receive upstream updates.
+
+If you only need to read the guidelines as they are, you can clone this repository directly or provide the GitHub file links if your AI agent can access them. A fork is not required for read-only use.
 
 Choose the Apple or Material Design 3 guideline according to the intended visual direction. The anti-AI-looking UI guideline can complement either. Avoid combining conflicting visual languages by default.
 
