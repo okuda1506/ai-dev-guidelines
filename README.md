@@ -13,11 +13,14 @@ I created this repository primarily for my own development workflow. I currently
 | File | Description |
 | --- | --- |
 | [Apple UI Design Guidelines](guidelines/apple-ui-design/README.md) | Independent UI design guidance inspired by Apple's Human Interface Guidelines, including Liquid Glass-inspired materials, typography, layout, and motion. |
+| [Material Design 3 UI Design Guidelines](guidelines/material-design-3/README.md) | Independent guidance inspired by Google's Material Design 3: canonical adaptive layouts, tonal surfaces, type, components, and interaction feedback. |
 | [Anti-AI-Looking UI Design Guidelines](guidelines/anti-ai-ui-design/README.md) | Ten principles for avoiding needless decoration, redundant wording, and usability problems commonly found in AI-generated UIs. |
 
 ## Usage
 
 Select the guidelines relevant to your implementation and ask your AI agent to read them before starting work. Clone this repository and specify the local file paths, or provide the GitHub file links if your agent can access them.
+
+Choose the Apple or Material Design 3 guideline according to the intended visual direction. The anti-AI-looking UI guideline can complement either. Avoid combining conflicting visual languages by default.
 
 ### Example prompt
 
@@ -43,4 +46,4 @@ Define the purpose, activation conditions, and workflow in a `SKILL.md` file, an
 
 Original documentation in this repository is made available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may use and adapt it with attribution and in accordance with the license terms. See [LICENSE](LICENSE) for details.
 
-External references, trademarks, and third-party materials are subject to their respective rights and terms. This repository is not an official Apple guideline and does not imply affiliation with or endorsement by Apple.
+External references, trademarks, and third-party materials are subject to their respective rights and terms. This repository is independent of Apple and Google and does not imply affiliation with or endorsement by either company.

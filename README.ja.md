@@ -13,11 +13,14 @@ AIを活用したソフトウェア開発で繰り返し使用する設計思想
 | ファイル | 内容 |
 | --- | --- |
 | [Apple UIデザインガイドライン](guidelines/apple-ui-design/README.ja.md) | AppleのHuman Interface Guidelinesを参考にした独自のUI設計指針。Liquid Glass風の質感、タイポグラフィ、レイアウト、モーションなど。 |
+| [Material Design 3 UIデザインガイドライン](guidelines/material-design-3/README.ja.md) | GoogleのMaterial Design 3を参考にした独自のUI設計指針。Adaptive Design、3種類の標準レイアウト、配色、書体、コンポーネント、操作感など。 |
 | [アンチAI風UIデザインガイドライン](guidelines/anti-ai-ui-design/README.ja.md) | AI生成UIにありがちな過剰な装飾や冗長な文言、操作性の問題を避けるための10項目。 |
 
 ## 使い方
 
 実装する内容に応じて必要なガイドラインを選び、AIに読み込ませた上で作業を依頼します。リポジトリをクローンしてローカルのファイルを指定するか、AIがアクセスできる場合はGitHub上のファイルを指定してください。
+
+目指すデザインに応じてAppleまたはMaterial Design 3のガイドラインを選択してください。アンチAI風UIのガイドラインはどちらにも併用できます。異なるデザイン言語は原則として混在させないようにします。
 
 ### プロンプト例
 
@@ -43,4 +46,4 @@ CodexやClaude Codeなど、Skillsに対応したAIツールで繰り返し利�
 
 本リポジトリの独自のドキュメントは [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) で提供します。出典を明記し、ライセンスの条件に従って利用・改変できます。詳しくは [LICENSE](LICENSE) を参照してください。
 
-外部の参考資料、商標、第三者の素材には、それぞれの権利と利用条件が適用されます。本リポジトリはAppleの公式ガイドラインではなく、Appleとの提携・公認を示すものではありません。
+外部の参考資料、商標、第三者の素材には、それぞれの権利と利用条件が適用されます。本リポジトリはApple・Googleの公式ガイドラインではなく、両社との提携・公認を示すものではありません。
